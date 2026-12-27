@@ -1,0 +1,39 @@
+{
+  "title": "Build makemore",
+  "tagline": "with Andrej Karpathy's lecture",
+  "video": "PaCmpygFfXo",
+  "upstream": {
+    "owner": "cs-crafters",
+    "repo": "build-your-own-makemore"
+  },
+  "storagePrefix": "mmc",
+  "hero": {
+    "title": "Build makemore from scratch",
+    "lede": "A character-level language model, by counting and then as a neural net, one stage at a time, alongside Andrej Karpathy.",
+    "stats": [
+      {
+        "value": "2 h",
+        "label": "of lecture"
+      },
+      {
+        "value": "~150",
+        "label": "lines of Python you write"
+      },
+      {
+        "value": "1",
+        "label": "big dependency: PyTorch"
+      }
+    ]
+  },
+  "doneMessage": "You built makemore!",
+  "certificate": {
+    "name": "Built makemore from scratch",
+    "what": "makemore",
+    "detail": "A bigram language model trained by counting and by gradient descent, a trigram model, and proper train/dev/test evaluation, written stage by stage alongside Andrej Karpathy's lecture.",
+    "files": [
+      "solution/makemore/bigram.py",
+      "solution/makemore/nn.py",
+      "solution/makemore/exercises.py"
+    ]
+  }
+}

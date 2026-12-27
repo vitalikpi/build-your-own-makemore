@@ -1,0 +1,97 @@
+[
+  {
+    "num": 1,
+    "slug": "01-dataset",
+    "title": "Stage 01: Reading the dataset"
+  },
+  {
+    "num": 2,
+    "slug": "02-bigram-dict",
+    "title": "Stage 02: Counting bigrams in a Python dict"
+  },
+  {
+    "num": 3,
+    "slug": "03-count-tensor",
+    "title": "Stage 03: Counting into a 2D tensor, with one `.` token"
+  },
+  {
+    "num": 4,
+    "slug": "04-sampling",
+    "title": "Stage 04: Sampling from the model"
+  },
+  {
+    "num": 5,
+    "slug": "05-broadcasting",
+    "title": "Stage 05: Broadcasting: normalize the rows"
+  },
+  {
+    "num": 6,
+    "slug": "06-nll",
+    "title": "Stage 06: The negative log likelihood"
+  },
+  {
+    "num": 7,
+    "slug": "07-smoothing",
+    "title": "Stage 07: Smoothing with fake counts"
+  },
+  {
+    "num": 8,
+    "slug": "08-nn-dataset",
+    "title": "Stage 08: A dataset for the neural net"
+  },
+  {
+    "num": 9,
+    "slug": "09-one-hot",
+    "title": "Stage 09: One-hot inputs and a linear layer"
+  },
+  {
+    "num": 10,
+    "slug": "10-softmax",
+    "title": "Stage 10: Softmax: from logits to probabilities"
+  },
+  {
+    "num": 11,
+    "slug": "11-vectorized-loss",
+    "title": "Stage 11: The vectorized loss"
+  },
+  {
+    "num": 12,
+    "slug": "12-training",
+    "title": "Stage 12: Backward, update, and the training loop"
+  },
+  {
+    "num": 13,
+    "slug": "13-regularization",
+    "title": "Stage 13: Regularization is smoothing"
+  },
+  {
+    "num": 14,
+    "slug": "14-sample-nn",
+    "title": "Stage 14: Sampling from the neural net"
+  },
+  {
+    "num": 15,
+    "slug": "15-trigram",
+    "title": "Stage 15: E01: A trigram model"
+  },
+  {
+    "num": 16,
+    "slug": "16-splits",
+    "title": "Stage 16: E02: Train, dev and test splits"
+  },
+  {
+    "num": 17,
+    "slug": "17-tune-smoothing",
+    "title": "Stage 17: E03: Tune the smoothing on dev"
+  },
+  {
+    "num": 18,
+    "slug": "18-indexing",
+    "title": "Stage 18: E04: Index instead of one-hot"
+  },
+  {
+    "num": 19,
+    "slug": "19-cross-entropy",
+    "title": "Stage 19: E05: F.cross_entropy"
+  }
+]
