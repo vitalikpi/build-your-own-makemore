@@ -72,3 +72,22 @@ def count_matrix(words, stoi):
         res[row, col] = count
 
     return res
+
+def sample(N, itos, g, n):
+    """n names sampled from the counts N, using torch.Generator g. Each name is a string
+       ending in the '.' that stopped it, like 'mor.'"""
+    names = []
+    for _ in range(n):
+        i = 0
+        name = ""
+        while True:
+            p = N[i, :].float()
+            p /= p.sum()
+            char_ind = torch.multinomial(p, 1,  replacement=True, generator=g).item()
+            name += itos[char_ind]
+            if itos[char_ind] == '.':
+                names.append(name)
+                break
+            i = char_ind
+
+    return names
