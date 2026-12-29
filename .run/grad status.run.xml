@@ -1,6 +1,6 @@
 <component name="ProjectRunConfigurationManager">
   <configuration default="false" name="grad status" type="PythonConfigurationType" factoryName="Python">
-    <module name="build-your-own-makemore" />
+    <module name="build-your-own-makemore-student-clone" />
     <option name="PARENT_ENVS" value="true" />
     <envs>
       <env name="PYTHONUNBUFFERED" value="1" />
